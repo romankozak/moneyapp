@@ -9,7 +9,9 @@ let project = Project(
             destinations: .iOS,
             product: .app,
             bundleId: "me.romankozak.moneyapp",
-            infoPlist: .default,
+            infoPlist: .extendingDefault(with: [
+                "CFBundleDisplayName": "MoneyApp"
+            ]),
             sources: ["Targets/App/Sources/**"],
             resources: ["Targets/App/Resources/**"],
             dependencies: [
